@@ -1,20 +1,20 @@
 {
-  "name": "dj_rest_auth",
-  "package": "dj-rest-auth",
-  "version": "1.0.0",
-  "title": "مكتبة dj_rest_auth — مكتبة dj_rest_auth للغة APL للغة APL",
-  "description": "مكتبة dj_rest_auth للغة APL. كلمات عربية للغة APL تلف حزمة dj_rest_auth.",
-  "entry": "dj_rest_auth_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dj-rest-auth"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dj_rest_auth"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dj_rest_auth"
+ "name": "dj_rest_auth",
+ "package": "dj-rest-auth",
+ "version": "1.0.0",
+ "title": "مكتبة dj_rest_auth للغة APL",
+ "description": "مكتبة dj_rest_auth للغة APL. كلمات عربية للغة APL تلف حزمة dj_rest_auth.",
+ "entry": "dj_rest_auth_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dj-rest-auth"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dj_rest_auth"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dj_rest_auth"
 }
