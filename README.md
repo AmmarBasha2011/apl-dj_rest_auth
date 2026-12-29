@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة dj_rest_auth للغة APL
 
 مكتبة dj_rest_auth للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dj_rest_auth`.
